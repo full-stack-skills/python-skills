@@ -2,7 +2,7 @@
 
 # python-skills
 
-**Python backend framework skills — Django, FastAPI, Flask**
+**Python development, frameworks, architecture, testing and operations**
 
 [![GitHub](https://img.shields.io/badge/github-full--stack--skills%2Fpython-skills-green.svg)](https://github.com/full-stack-skills/python-skills)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
@@ -24,7 +24,7 @@
 
 **Python 技能** 是一组 AI 编码智能体技能，属于 [Full Stack Skills](https://github.com/partme-ai/full-stack-skills) 生态，由 [PartMe.AI](https://github.com/partme-ai) 维护。
 
-本包包含 **3 个技能**。每个技能是一个独立的 `SKILL.md` 文件，AI 智能体按需加载。
+本包包含 **19 个技能**。每个技能是一个独立的 `SKILL.md` 文件，AI 智能体按需加载。
 
 ## 📦 安装
 
@@ -38,13 +38,29 @@ npx skills add full-stack-skills/python-skills
 npx skills add full-stack-skills/python-skills --skill <skill-name>
 ```
 
-## 🎯 技能列表 (3)
+## 🎯 技能列表 (19)
 
 | 技能 | 描述 |
 |------|------|
-| `django` | Provides comprehensive guidance for Django framework including models, views, templates, forms, admin, REST framework... |
-| `fastapi` | Provides comprehensive guidance for FastAPI framework including routing, request validation, dependency injection, as... |
-| `flask` | Provides comprehensive guidance for Flask framework including routing, templates, forms, database integration, extens... |
+| `python-django` | Provides comprehensive guidance for Django framework including models, views, templates, forms, admin, REST framework... |
+| `python-fastapi` | Provides comprehensive guidance for FastAPI framework including routing, request validation, dependency injection, as... |
+| `python-flask` | Provides comprehensive guidance for Flask framework including routing, templates, forms, database integration, extens... |
+| `python-anti-patterns` | 识别并修正 Python 常见反模式。 |
+| `python-architecture-patterns` | 划分服务边界，选择分层、六边形架构或领域驱动设计。 |
+| `python-background-jobs` | 设计后台作业、工作进程与异步任务处理。 |
+| `python-coding-conventions` | 统一 Python 格式、命名和文档约定。 |
+| `python-configuration` | 管理应用设置与环境配置。 |
+| `python-design-patterns` | 选择适合业务的设计模式并简化 Python 抽象。 |
+| `python-error-handling` | 校验输入，设计异常层次与部分失败的处理方式。 |
+| `python-fastapi-templates` | 使用可复用的应用和测试模板创建 FastAPI 项目。 |
+| `python-observability` | 为 Python 服务接入日志、指标和调用链追踪。 |
+| `python-packaging` | 组织、构建和分发 Python 包。 |
+| `python-performance-optimization` | 分析 Python 工作负载并优化性能瓶颈。 |
+| `python-project-structure` | 组织模块、包和公开接口。 |
+| `python-resilience` | 为瞬时故障设置超时、退避和重试上限。 |
+| `python-resource-management` | 使用上下文管理器，确保资源正确释放。 |
+| `python-testing-patterns` | 用 pytest 夹具、模拟对象和参数化测试验证行为。 |
+| `python-type-safety` | 使用类型注解、泛型和静态检查。 |
 
 ## 🤖 支持的智能体
 

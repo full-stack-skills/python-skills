@@ -96,7 +96,7 @@ This is a layering violation. The service layer must not import from handlers. I
 ## Related Skills
 
 - **`python-testing-patterns`** — Test each layer in isolation using the dependency injection structure established here. Install: `npx skills add full-stack-skills/python-skills --skill python-testing-patterns`.
-- **`python-project-setup`** — Set up project structure and tooling that enforces layer boundaries from the start. Install: `npx skills add full-stack-skills/python-skills --skill python-project-setup`.
+- **`python-project-structure`** — Set up project structure and tooling that enforces layer boundaries from the start. Install: `npx skills add full-stack-skills/python-skills --skill python-project-structure`.
 
 ## 能力边界
 

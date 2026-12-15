@@ -2,7 +2,7 @@
 
 # python-skills
 
-**Python backend framework skills — Django, FastAPI, Flask**
+**Python development, frameworks, architecture, testing and operations**
 
 [![GitHub](https://img.shields.io/badge/github-full--stack--skills%2Fpython-skills-green.svg)](https://github.com/full-stack-skills/python-skills)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
@@ -24,7 +24,7 @@ English | [简体中文](./README.zh-CN.md)
 
 **Python Skills** is a curated collection of Agent Skills for AI coding agents, part of the [Full Stack Skills](https://github.com/partme-ai/full-stack-skills) ecosystem maintained by [PartMe.AI](https://github.com/partme-ai).
 
-This package includes **3 skills**. Each skill is a self-contained `SKILL.md` file that AI agents load on-demand.
+This package includes **19 skills**. Each skill is a self-contained `SKILL.md` file that AI agents load on-demand.
 
 ## 📦 Install
 
@@ -38,13 +38,29 @@ Or install specific skills:
 npx skills add full-stack-skills/python-skills --skill <skill-name>
 ```
 
-## 🎯 Skills (3)
+## 🎯 Skills (19)
 
 | Skill | Description |
 |-------|-------------|
-| `django` | Provides comprehensive guidance for Django framework including models, views, templates, forms, admin, REST framework... |
-| `fastapi` | Provides comprehensive guidance for FastAPI framework including routing, request validation, dependency injection, as... |
-| `flask` | Provides comprehensive guidance for Flask framework including routing, templates, forms, database integration, extens... |
+| `python-django` | Provides comprehensive guidance for Django framework including models, views, templates, forms, admin, REST framework... |
+| `python-fastapi` | Provides comprehensive guidance for FastAPI framework including routing, request validation, dependency injection, as... |
+| `python-flask` | Provides comprehensive guidance for Flask framework including routing, templates, forms, database integration, extens... |
+| `python-anti-patterns` | Identify and fix common Python pitfalls. |
+| `python-architecture-patterns` | Plan service boundaries and layered, hexagonal or domain-driven architectures. |
+| `python-background-jobs` | Design background jobs, workers and asynchronous task processing. |
+| `python-coding-conventions` | Apply Python formatting, naming and documentation conventions. |
+| `python-configuration` | Manage application settings and environment-specific configuration. |
+| `python-design-patterns` | Choose design patterns and simplify Python abstractions. |
+| `python-error-handling` | Validate inputs, model exceptions and handle partial failures. |
+| `python-fastapi-templates` | Start a FastAPI project with reusable application and test templates. |
+| `python-observability` | Instrument Python services with logs, metrics and traces. |
+| `python-packaging` | Structure, build and distribute Python packages. |
+| `python-performance-optimization` | Profile Python workloads and address bottlenecks. |
+| `python-project-structure` | Organize modules, packages and public interfaces. |
+| `python-resilience` | Bound timeouts and retries for transient failures. |
+| `python-resource-management` | Use context managers and clean up resources. |
+| `python-testing-patterns` | Write tests with pytest fixtures, mocks and parametrization. |
+| `python-type-safety` | Use type hints, generics and static checking. |
 
 ## 🤖 Supported Agents
 

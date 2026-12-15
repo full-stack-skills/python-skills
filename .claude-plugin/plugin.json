@@ -10,8 +10,24 @@
   "repository": "https://github.com/full-stack-skills/python-skills",
   "source": "./",
   "skills": [
-    "./skills/django",
-    "./skills/fastapi",
-    "./skills/flask"
+    "./skills/python-django",
+    "./skills/python-fastapi",
+    "./skills/python-flask",
+    "./skills/python-anti-patterns",
+    "./skills/python-architecture-patterns",
+    "./skills/python-background-jobs",
+    "./skills/python-coding-conventions",
+    "./skills/python-configuration",
+    "./skills/python-design-patterns",
+    "./skills/python-error-handling",
+    "./skills/python-fastapi-templates",
+    "./skills/python-observability",
+    "./skills/python-packaging",
+    "./skills/python-performance-optimization",
+    "./skills/python-project-structure",
+    "./skills/python-resilience",
+    "./skills/python-resource-management",
+    "./skills/python-testing-patterns",
+    "./skills/python-type-safety"
   ]
 }
